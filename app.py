@@ -283,6 +283,11 @@ with data_tab:
         .reset_index()
     )
     age_summary["PurchaseRate"] = age_summary["PurchaseRate"] * 100
+
+    # Plotly's JSON encoder cannot serialize pandas Interval objects created by
+    # pd.cut(). Convert the grouped interval labels to regular Python strings.
+    age_summary["AgeGroup"] = age_summary["AgeGroup"].astype(str)
+
     st.subheader("Purchase response by age group")
     age_fig = px.bar(
         age_summary,
