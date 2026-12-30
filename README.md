@@ -48,7 +48,7 @@ Keep app.py, model_utils.py, and Social_Network_Ads.csv in the repository root.
 | model_utils.py | Dataset validation, preprocessing pipelines, cross-validation, and model evaluation |
 | requirements.txt | Python dependencies for the dashboard and notebook |
 | Social_Network_Ads.csv | Supplied customer purchase-response dataset |
-| code.ipynb | Original project analysis notebook |
+| code.ipynb | Project notebook with revised cross-validation and prediction workflow |
 | Project 1.docx | Project report |
 | Customer_Insurance_Purchases_Case_Study_Presentation.pptx | Project presentation |
 
